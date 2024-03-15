@@ -32,7 +32,7 @@ async function submitCode(code, languageId, input) {
 }
 
 // Function to get the result of a submission with a delay
-async function getSubmissionResultWithDelay(submissionToken, delayMs) {
+async function getSubmissionResultWithDelay(submissionToken) {
   return new Promise((resolve, reject) => {
     setTimeout(async () => {
       try {
@@ -53,7 +53,7 @@ async function getSubmissionResultWithDelay(submissionToken, delayMs) {
         console.error('Error getting submission result from Judge0 API:', error.response ? error.response.data : error.message);
         reject(error);
       }
-    }, delayMs);
+    }, );
   });
 }
 
