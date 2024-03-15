@@ -61,7 +61,7 @@ app.post("/run", async (req, res) => {
             console.log('Code submitted successfully. Submission token:', submissionToken);
 
             // Wait for the submission result with a delay
-            const result = await getSubmissionResultWithDelay(submissionToken);
+            const result = await getSubmissionResultWithDelay(submissionToken, 5000);
             console.log('Submission result:', result);
 
             // Process the result
